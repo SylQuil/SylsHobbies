@@ -63,7 +63,16 @@ public class SylsHobbies
     {
         if (event.getTabKey() == CreativeModeTabs.INGREDIENTS) {
             event.accept(ModItems.FLUTE);
-            event.accept(ModItems.INSTRUMENT_KEY);
+            event.accept(ModItems.FLUTE_BODY);
+            event.accept(ModItems.HEADJOINT);
+            
+            event.accept(ModItems.KEY_ASSEMBLY);
+            event.accept(ModItems.PADS);
+            event.accept(ModItems.KEY_CUPS);
+            event.accept(ModItems.SPRINGS);
+            event.accept(ModItems.ARMS);
+            event.accept(ModItems.PINS);
+            event.accept(ModItems.SHELLAC);
         }
 
     }

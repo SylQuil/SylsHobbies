@@ -20,7 +20,17 @@ public class ModCreativeModeTabs {
                     .title(Component.translatable("creativetab.syls_hobbies_tab"))
                     .displayItems((pParameters, pOutput) -> {
                         pOutput.accept(ModItems.FLUTE.get());
-                        pOutput.accept(ModItems.INSTRUMENT_KEY.get());
+                        pOutput.accept(ModItems.FLUTE_BODY.get());
+                        pOutput.accept(ModItems.HEADJOINT.get());
+
+                        pOutput.accept(ModItems.KEY_ASSEMBLY.get());
+                        pOutput.accept(ModItems.PADS.get());
+                        pOutput.accept(ModItems.KEY_CUPS.get());
+                        pOutput.accept(ModItems.SPRINGS.get());
+                        pOutput.accept(ModItems.ARMS.get());
+                        pOutput.accept(ModItems.PINS.get());
+                        pOutput.accept(ModItems.SHELLAC.get());
+
 
                         pOutput.accept(ModBlocks.INSTRUMENT_WORKBENCH.get());
                     })
