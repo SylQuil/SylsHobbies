@@ -11,6 +11,7 @@ public class ModItems {
     public static final DeferredRegister<Item> ITEMS =
             DeferredRegister.create(ForgeRegistries.ITEMS, SylsHobbies.MOD_ID);
 
+    //adds new item
     public static final RegistryObject<Item> FLUTE = ITEMS.register("flute",
             () -> new Item(new Item.Properties()));
 

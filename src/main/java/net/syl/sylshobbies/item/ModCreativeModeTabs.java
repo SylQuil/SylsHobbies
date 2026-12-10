@@ -8,17 +8,21 @@ import net.minecraftforge.eventbus.api.IEventBus;
 import net.minecraftforge.registries.DeferredRegister;
 import net.minecraftforge.registries.RegistryObject;
 import net.syl.sylshobbies.SylsHobbies;
+import net.syl.sylshobbies.block.ModBlocks;
 
 public class ModCreativeModeTabs {
     public static final DeferredRegister<CreativeModeTab> CREATIVE_MODE_TABS =
             DeferredRegister.create(Registries.CREATIVE_MODE_TAB, SylsHobbies.MOD_ID);
 
+    //adds items/blocks to the Syls Hobbies creative tab
     public static final RegistryObject<CreativeModeTab> TUTORIAL_TAB = CREATIVE_MODE_TABS.register("syls_hobbies_tab",
             ()-> CreativeModeTab.builder().icon(() -> new ItemStack(ModItems.FLUTE.get()))
                     .title(Component.translatable("creativetab.syls_hobbies_tab"))
                     .displayItems((pParameters, pOutput) -> {
                         pOutput.accept(ModItems.FLUTE.get());
                         pOutput.accept(ModItems.INSTRUMENT_KEY.get());
+
+                        pOutput.accept(ModBlocks.INSTRUMENT_WORKBENCH.get());
                     })
                     .build());
 
