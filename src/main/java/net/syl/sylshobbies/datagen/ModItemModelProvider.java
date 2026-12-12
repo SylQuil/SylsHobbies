@@ -17,17 +17,9 @@ public class ModItemModelProvider extends ItemModelProvider {
 
     @Override
     protected void registerModels() {
-        simpleItem(ModItems.FLUTE)
-        simpleItem(ModItems.FLUTE_BODY)
-        simpleItem(ModItems.HEADJOINT)
-        simpleItem(ModItems.ARMS)
-        simpleItem(ModItems.KEY_ASSEMBLY)
-        simpleItem(ModItems.KEY_CUPS)
-        simpleItem(ModItems.KEYS)
-        simpleItem(ModItems.SHELLAC)
-        simpleItem(ModItems.SPRINGS)
-        simpleItem(ModItems.PINS)
-        simpleItem(ModItems.PADS)
+        simpleItem(ModItems.FLUTE);
+        simpleItem(ModItems.KEY_ASSEMBLY);
+        simpleItem(ModItems.PADS);
     }
 
     private ItemModelBuilder simpleItem(RegistryObject<Item> item) {

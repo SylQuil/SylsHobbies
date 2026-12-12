@@ -7,12 +7,14 @@ import net.minecraftforge.common.data.ExistingFileHelper;
 import net.minecraftforge.data.event.GatherDataEvent;
 import net.minecraftforge.fml.common.Mod;
 import net.syl.sylshobbies.SylsHobbies;
+import net.minecraftforge.eventbus.api.SubscribeEvent;
 
 import java.util.concurrent.CompletableFuture;
 
-@Mod.EventBusSubscriber(modid = SylsHobbies.MOD_ID, bus = Mod.EventBusSubscriber.Bus)
+@Mod.EventBusSubscriber(modid = SylsHobbies.MOD_ID, bus = Mod.EventBusSubscriber.Bus.MOD)
 public class DataGenerators {
-    private static void gatherData(GatherDataEvent event) {
+    @SubscribeEvent
+    public static void gatherData(GatherDataEvent event) {
         DataGenerator generator = event.getGenerator() ;
         PackOutput packOutput = generator.getPackOutput();
         ExistingFileHelper existingFileHelper = event.getExistingFileHelper();

@@ -21,7 +21,7 @@ import java.util.function.Consumer;
 
 public class ModRecipeProvider extends RecipeProvider implements IConditionBuilder {
 
-    private static final List<ItemLike> INSTRUMENT_SMELTABLES = List.of(ModItems.SHELLAC.get(),)
+    private static final List<ItemLike> INSTRUMENT_SMELTABLES = List.of(ModItems.SHELLAC.get());
 
     public ModRecipeProvider(PackOutput pOutput) {
         super(pOutput);
@@ -32,7 +32,7 @@ public class ModRecipeProvider extends RecipeProvider implements IConditionBuild
         oreSmelting(pWriter, INSTRUMENT_SMELTABLES, RecipeCategory.MISC, ModItems.SHELLAC.get(), .25f, 200, "shellac");
 
         ShapedRecipeBuilder.shaped(RecipeCategory.MISC, ModBlocks.INSTRUMENT_WORKBENCH.get())
-                .pattern("#T#")
+                .pattern(" T ")
                 .pattern("SSS")
                 .pattern("PAP")
                 .define('T', Items.STICK)
@@ -45,7 +45,9 @@ public class ModRecipeProvider extends RecipeProvider implements IConditionBuild
                 .save(pWriter);
 
         ShapelessRecipeBuilder.shapeless(RecipeCategory.MISC, ModItems.KEYS.get(), 1)
-                .requires(ModItems.PADS.get(), ModItems.KEY_CUPS.get(), ModItems.SHELLAC.get())
+                .requires(ModItems.PADS.get())
+                .requires(ModItems.KEY_CUPS.get())
+                .requires(ModItems.SHELLAC.get())
                 .unlockedBy(getHasName(ModItems.SHELLAC.get()), has(ModItems.SHELLAC.get()))
                         .save(pWriter);
 
