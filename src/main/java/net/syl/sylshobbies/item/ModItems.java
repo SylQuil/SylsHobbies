@@ -43,6 +43,9 @@ public class ModItems {
     public static final RegistryObject<Item> SHELLAC = ITEMS.register("shellac",
             () -> new Item(new Item.Properties()));
 
+    public static final RegistryObject<Item> KEYS = ITEMS.register("keys",
+            () -> new Item(new Item.Properties()));
+
 
 
 

@@ -30,6 +30,7 @@ public class ModCreativeModeTabs {
                         pOutput.accept(ModItems.ARMS.get());
                         pOutput.accept(ModItems.PINS.get());
                         pOutput.accept(ModItems.SHELLAC.get());
+                        pOutput.accept(ModItems.KEYS.get());
 
 
                         pOutput.accept(ModBlocks.INSTRUMENT_WORKBENCH.get());

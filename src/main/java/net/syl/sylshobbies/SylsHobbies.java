@@ -73,6 +73,7 @@ public class SylsHobbies
             event.accept(ModItems.ARMS);
             event.accept(ModItems.PINS);
             event.accept(ModItems.SHELLAC);
+            event.accept(ModItems.KEYS);
         }
 
     }
