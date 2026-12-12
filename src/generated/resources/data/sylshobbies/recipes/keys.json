@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "item": "sylshobbies:pads"
+    },
+    {
+      "item": "sylshobbies:key_cups"
+    },
+    {
+      "item": "sylshobbies:shellac"
+    }
+  ],
+  "result": {
+    "item": "sylshobbies:keys"
+  }
+}

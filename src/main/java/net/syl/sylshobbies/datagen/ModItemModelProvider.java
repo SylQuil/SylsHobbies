@@ -17,9 +17,11 @@ public class ModItemModelProvider extends ItemModelProvider {
 
     @Override
     protected void registerModels() {
-        simpleItem(ModItems.FLUTE);
+
         simpleItem(ModItems.KEY_ASSEMBLY);
         simpleItem(ModItems.PADS);
+
+        simpleItem(ModItems.BARDIC_LEATHERS);
     }
 
     private ItemModelBuilder simpleItem(RegistryObject<Item> item) {
